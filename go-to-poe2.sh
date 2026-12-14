@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 
-TARGET="/run/media/tarasato/SN750-1TB/SteamLibrary/steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/My Documents/My Games/Path of Exile 2/"
+TARGET="/mnt/SN750-1TB/SteamLibrary/steamapps/compatdata/2694490/pfx/drive_c/users/steamuser/Documents/My Games/Path of Exile 2/"
 
 if [ ! -d "$TARGET" ]; then
     echo "ไม่พบโฟลเดอร์: $TARGET"

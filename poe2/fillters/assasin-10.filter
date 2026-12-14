@@ -6,18 +6,15 @@
 # ฟิลเตอร์จับที่ "ฐานไอเทม" + Rarity Unique ดังนั้นยูนีคอื่นบนฐานเดียวกัน
 # จะถูกไฮไลต์ด้วย
 #
-# Essentia Sanguis      -> Furtive Wraps
-# Powertread            -> Hunting Shoes
-# Cospri's Will         -> Assassin Garb
-# Atsak's Sight         -> Veiled Mask
-# Carnage Heart         -> Amber Amulet
-# Original Sin          -> Amethyst Ring
-# Darkness Enthroned    -> Fine Belt
-# Golden Obi            -> Golden Obi (ตรวจชื่อฐานในเกมให้ตรง)
+# Frayed Shoes -> Nightwalker Frayed Shoes
+# Phantom Kris -> midgame
+# Spectral Kris -> endgame
+# Amber Amulet -> Carnage Heart Amber Amulet
+
 #===============================================================
 
 Show
-    BaseType == "Furtive Wraps" "Hunting Shoes" "Assassin Garb" "Veiled Mask" "Amber Amulet" "Amethyst Ring" "Fine Belt" "Golden Obi"
+    BaseType == "Frayed Shoes" "Phantom Kris" "Spectral Kris" "Amber Amulet"
     Rarity Unique
     SetFontSize 45
     SetTextColor 255 255 255 255
@@ -31,7 +28,7 @@ Show
 # เสียงเดิมแต่เบาลง (V = 100) สีขาว/ฟ้าให้ต่างจากยูนีค
 # ถ้าต้องการเฉพาะ ilvl สูง เอา # หน้า ItemLevel ออก
 Show
-    BaseType == "Furtive Wraps" "Hunting Shoes" "Assassin Garb" "Veiled Mask" "Amber Amulet" "Amethyst Ring" "Fine Belt" "Golden Obi"
+    BaseType == "Frayed Shoes" "Phantom Kris" "Spectral Kris" "Amber Amulet"
     Rarity Normal
     # ItemLevel >= 81
     SetFontSize 40

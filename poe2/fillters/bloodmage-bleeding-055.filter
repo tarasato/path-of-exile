@@ -3,3 +3,30 @@
 # Voll's Protector Plated Vestments
 # Redflare Conduit Anchorite Garb
 # The Covenant Altar Robe
+# Barbed Spear
+
+Show
+    BaseType == "Barbed Spear"
+    Rarity Unique
+    SetFontSize 45
+    SetTextColor 255 255 255 255
+    SetBorderColor 255 40 40 255
+    SetBackgroundColor 200 0 0 255
+    PlayAlertSound 1 300
+    PlayEffect Red
+    MinimapIcon 0 Red Star
+
+#--- Normal (ของขาว) ฐานเดียวกัน สำหรับเอาไปคราฟต์เอง ----------
+# เสียงเดิมแต่เบาลง (V = 100) สีขาว/ฟ้าให้ต่างจากยูนีค
+# ถ้าต้องการเฉพาะ ilvl สูง เอา # หน้า ItemLevel ออก
+Show
+    BaseType == "Barbed Spear"
+    Rarity Normal
+    # ItemLevel >= 81
+    SetFontSize 40
+    SetTextColor 255 255 255 255
+    SetBorderColor 80 200 255 255
+    SetBackgroundColor 0 70 110 255
+    PlayAlertSound 1 100
+    PlayEffect Cyan
+    MinimapIcon 1 Cyan Circle
